@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="whatever" parallel="methods">
+<listeners>
+    <listener class-name="com.testng.BaseListner" />
+    
+  </listeners>
+
+<test name="jaichatai">
+<parameter name="browser" value="firefox"></parameter>
+<classes>
+<class name="com.testng.RegreesionTest">
+<methods>
+<include name="openBrowser"></include>
+</methods>
+</class>
+</classes>
+
+</test>
+
+<test name="jaichatai1">
+<parameter name="browser" value="chrome"></parameter>
+<classes>
+<class name="com.testng.RegreesionTest">
+<methods>
+<include name="openBrowser1"></include>
+</methods>
+</class>
+</classes>
+
+</test>
+
+
+</suite>

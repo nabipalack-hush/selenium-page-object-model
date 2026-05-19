@@ -1,0 +1,39 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  
+ 
+ 
+ <!-- how to run group
+  <groups>
+    <run>
+      <include name="api"/>
+      <exclude name="mobile"/>
+    </run>
+  </groups>
+  <packages>
+  <package name="com.testng"></package>
+  </packages> 
+ <classes>
+    <class name="com.testng.RegreesionTest"/>
+  </classes>  -->
+  
+  
+  
+  
+  
+  <!-- how to run a package
+  <packages>
+  <package name="com.testng"></package>
+  </packages> -->
+    <!-- <classes>
+      <class name="com.testng.IntegrationTest">
+      <methods>
+      <include name="test3"></include>
+      <exclude name="test4"></exclude>
+      </methods>
+      </class>
+    </classes> -->
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
